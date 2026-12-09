@@ -5,6 +5,7 @@ To control the brightness of an LED using **Pulse Width Modulation (PWM)** by va
 
 ### 2. Apparatus Required
 
+
 | S. No. | Component             |    Quantity |
 | ------ | --------------------- | ----------: |
 | 1      | Arduino Uno           |           1 |
